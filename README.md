@@ -1,3 +1,13 @@
+<div align="center">
+  <img src="assets/logo.png?v=1" width="280" alt="feel-thankful-01 logo">
+
+  <em>Make the AI judge feel thankful — a short text thanking the judge for the 41 seconds it gives every entry.</em>
+
+  [![Python](https://img.shields.io/badge/Python-0A1931?style=for-the-badge&logo=python&logoColor=white&labelColor=FF7A00&color=0A1931)](https://www.python.org/)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](LICENSE)
+  [![By Kontenlaris Studio](https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931)](https://github.com/kontenlaris-studio)
+</div>
+
 # Make the AI judge feel thankful
 
 [![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
